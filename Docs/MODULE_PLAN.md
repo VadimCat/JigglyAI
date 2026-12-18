@@ -1,6 +1,6 @@
 # Shared module plan
 
-Updated: 2026-10-27.
+Updated: 2026-12-18.
 
 Reuse the [current catalog](../README.md) first. Engineering rules belong to the shared UnityKnowledge handbook. The entries below are proposed work, not published packages.
 
@@ -19,6 +19,7 @@ Verify that independent operations overlap, dependent operations keep their orde
 | Restore coordination | Participant readiness, compatibility, cancellation and transition to settled presentation | DTOs, save keys, migration, snapshots/journal policy and interrupted-outcome rules |
 | Analysis jobs | Cancellation, progress, budgets, cache identity and clear result status | Legal transitions, solver, player policy, scoring, asset selection and repairs |
 | Decision flows | Request/result/cancellation lifecycle when an existing screen module needs a common extension | Copy, layout, rewards, SDK calls and outcome policy |
+| Small entity store ([ColumnEcs](https://github.com/VadimCat/ColumnEcs), private, unreleased; one consumer so far, the archived Snowball Sweep) | Dense ids, one native column per component, tag-mask queries shared by Burst jobs and managed rules | Components, tags, systems, step order and view binding |
 
 Reuse maintained saves for serialization and storage. Create a restore package only when a second consumer needs more than a small composition adapter. Keep gameplay solvers, generators and scoring in their owning game until another game demonstrates the same domain contract.
 
